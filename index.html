@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopNow - Thương mại điện tử</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">ShopNow</div>
+
+    <nav>
+      <a href="#">Trang chủ</a>
+      <a href="#products">Sản phẩm</a>
+      <a href="#">Liên hệ</a>
+    </nav>
+
+    <button id="open-cart" class="cart-btn">
+      Giỏ hàng: <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <section class="hero">
+    <h1>Mua sắm thông minh mỗi ngày</h1>
+    <p>Sản phẩm chất lượng, giá tốt, giao hàng nhanh chóng.</p>
+    <button id="scroll-products">Xem sản phẩm</button>
+  </section>
+
+  <section class="controls">
+    <input type="text" id="search" placeholder="Tìm kiếm sản phẩm..." />
+
+    <select id="category-filter">
+      <option value="all">Tất cả danh mục</option>
+      <option value="Điện tử">Điện tử</option>
+      <option value="Thời trang">Thời trang</option>
+      <option value="Gia dụng">Gia dụng</option>
+      <option value="Phụ kiện">Phụ kiện</option>
+    </select>
+  </section>
+
+  <main class="container" id="products">
+    <div id="product-list" class="product-list"></div>
+  </main>
+
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h2>Giỏ hàng</h2>
+      <button id="close-cart">Đóng</button>
+    </div>
+
+    <div id="cart-items">
+      <p class="empty-message">Giỏ hàng đang trống.</p>
+    </div>
+
+    <div class="cart-total">
+      Tổng tiền: <span id="cart-total">0đ</span>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <!-- jQuery local đã tải -->
+  <script src="jquery-4.0.0.min.js"></script>
+
+  <!-- File dữ liệu sản phẩm -->
+  <script src="products.js"></script>
+
+  <!-- File xử lý giao diện và giỏ hàng -->
+  <script src="cart.js"></script>
+</body>
+</html>
