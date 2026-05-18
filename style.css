@@ -28,14 +28,63 @@ body {
   color: #38bdf8;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 12px;
+nav {
+  display: block;
 }
 
-nav a:hover {
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu > li {
+  position: relative;
+  margin-left: 12px;
+}
+
+.nav-menu > li:first-child {
+  margin-left: 0;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 10px;
+  display: block;
+}
+
+.nav-menu a:hover {
   color: #38bdf8;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #111827;
+  border: 1px solid #333;
+  border-radius: 8px;
+  min-width: 180px;
+  margin-top: 8px;
+  padding: 8px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  z-index: 30;
+}
+
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu a {
+  padding: 8px 14px;
+}
+
+.nav-item-has-dropdown:hover .dropdown-menu {
+  display: block;
 }
 
 .cart-btn {
